@@ -167,5 +167,23 @@
       ]]></description>
       <enclosure url="https://github.com/SyncEdge/agentawake-releases/releases/download/v1.0.6/AgentAwake-1.0.6.dmg" type="application/octet-stream" sparkle:edSignature="mduPw32GfMZPdyxmZuLsUVDNyE+RqgYIe8Mt3+cKCXx3OFNKZwbgEJsVF+vBs4oghAtv1WyUrszh3qNxRneqAw==" length="5370003"/>
     </item>
+    <item>
+      <title>Version 1.0.7</title>
+      <pubDate>Sun, 20 Dec 2026 15:30:02 +0000</pubDate>
+      <sparkle:version>145</sparkle:version>
+      <sparkle:shortVersionString>1.0.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h2>AgentAwake 1.0.7</h2>
+<p>See how fast your Mac charges.</p>
+<ul>
+  <li><b>Battery watts at a glance:</b> a new tile next to CPU shows the power going into the battery while it charges (for example <b>+67W</b>) or coming out of it on battery (<b>−12W</b>). Hover it for what the Mac itself uses and your charger's rating.</li>
+  <li><b>Battery power graph:</b> click the tile to see the last 5 minutes to 1 hour: watts into or out of the battery, what the Mac uses, and your charger's limit. The window also shows the average, the peak, the energy stored or used, and the charge gained. Hover the graph to read any moment.</li>
+  <li>Readings stay on your Mac and in memory only; quitting AgentAwake clears the graph.</li>
+</ul>
+<p>Nothing to do for the helper: it is unchanged.</p>
+      ]]></description>
+      <enclosure url="https://github.com/SyncEdge/agentawake-releases/releases/download/v1.0.7/AgentAwake-1.0.7.dmg" type="application/octet-stream" sparkle:edSignature="+49cm3vCsTXy5MnWKzu4uwUzHZRK6C3vKFR0H5aXIa6Hipw4uD9ekT37GUMSvA3Iw1crU8BWvKy0uG9muq7xCg==" length="5624386"/>
+    </item>
   </channel>
 </rss>
