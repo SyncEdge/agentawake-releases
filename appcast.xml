@@ -185,5 +185,29 @@
       ]]></description>
       <enclosure url="https://github.com/SyncEdge/agentawake-releases/releases/download/v1.0.7/AgentAwake-1.0.7.dmg" type="application/octet-stream" sparkle:edSignature="+49cm3vCsTXy5MnWKzu4uwUzHZRK6C3vKFR0H5aXIa6Hipw4uD9ekT37GUMSvA3Iw1crU8BWvKy0uG9muq7xCg==" length="5624386"/>
     </item>
+    <item>
+      <title>Version 1.0.8</title>
+      <pubDate>Sat, 26 Dec 2026 14:06:00 +0000</pubDate>
+      <sparkle:version>166</sparkle:version>
+      <sparkle:shortVersionString>1.0.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h2>AgentAwake 1.0.8</h2>
+<p>See which app or agent uses your Mac, and what it did over time.</p>
+<ul>
+  <li><b>Fix for macOS 27:</b> on some macOS 27 versions, a Mac whose lid was already closed could stay awake after your agents finished. It now goes to sleep as it should.</li>
+  <li><b>Correct CPU temperature on Apple silicon:</b> cores that macOS had switched off counted as about 5 °C, so the CPU average could read far too low and fans on a curve ran too slowly. They are left out now.</li>
+  <li><b>New panel:</b> clearer status, and the busiest apps and agents behind each tile. Click CPU, memory or storage to see them.</li>
+  <li><b>Usage window:</b> CPU, memory and storage for each app and agent, from the last hour to 90 days, with the times your agents worked marked. An agent counts together with everything it started. History stays on this Mac, and you can clear it or turn it off.</li>
+  <li><b>Battery graph:</b> now a tab of the Usage window instead of a window of its own.</li>
+  <li><b>Quit or stop from AgentAwake:</b> it always asks first.</li>
+  <li><b>Alerts:</b> be told when one app uses too much CPU, memory or storage. Off until you set one.</li>
+  <li><b>Lifetime license:</b> $19.99 once, next to the yearly plan, for up to 3 Macs. Already on the yearly plan? Open License… to switch and keep your key.</li>
+  <li>A yearly license keeps working for 7 days while a renewal payment is sorted out.</li>
+</ul>
+<p>The helper updates itself within a minute or so.</p>
+      ]]></description>
+      <enclosure url="https://github.com/SyncEdge/agentawake-releases/releases/download/v1.0.8/AgentAwake-1.0.8.dmg" type="application/octet-stream" sparkle:edSignature="wk7n0odMX3RLR0g+SYxRzfj/SysKTAJgXEhl9u1tn32qGYX9jTlkimJ1cAn3+4XHac+23EMxPu/BYfB8655QDw==" length="7746701"/>
+    </item>
   </channel>
 </rss>
