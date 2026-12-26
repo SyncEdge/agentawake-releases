@@ -224,5 +224,22 @@
       ]]></description>
       <enclosure url="https://github.com/SyncEdge/agentawake-releases/releases/download/v1.0.9/AgentAwake-1.0.9.dmg" type="application/octet-stream" sparkle:edSignature="Y+xAzvRz5V65Ui8pY424Xv+vNpT7O8nZtGAO2NZK/qld3cVpN6RNNNNDVdhKOOt/36t64hCnV1LYx4sMreJQCw==" length="7749234"/>
     </item>
+    <item>
+      <title>Version 1.1.0</title>
+      <pubDate>Sat, 26 Dec 2026 15:46:37 +0000</pubDate>
+      <sparkle:version>174</sparkle:version>
+      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h2>AgentAwake 1.1.0</h2>
+<ul>
+  <li><b>One window:</b> CPU, Memory, Storage, Battery, Cooling, Agents, Settings, License and Helper are now pages of one window with a sidebar, instead of seven separate windows.</li>
+  <li><b>Icons and colours:</b> each measurement has its own icon and colour, in the panel, the sidebar and the graphs. Red is only for warnings.</li>
+  <li><b>Agents:</b> an agent shows the icon of its maker's app when that app is on your Mac.</li>
+  <li><b>Cooling:</b> a temperature graph of the last hour, and a fan curve you can also edit with the keyboard.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/SyncEdge/agentawake-releases/releases/download/v1.1.0/AgentAwake-1.1.0.dmg" type="application/octet-stream" sparkle:edSignature="1TdxtR5qCmWIE1QucYO0pSsEc7KeXuMTloOZTHmbVCClRK9r0UVQpsKoHfZ5qhIaYl9LtU+D72Crbh75x8d/BA==" length="8170405"/>
+    </item>
   </channel>
 </rss>
