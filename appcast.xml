@@ -209,5 +209,20 @@
       ]]></description>
       <enclosure url="https://github.com/SyncEdge/agentawake-releases/releases/download/v1.0.8/AgentAwake-1.0.8.dmg" type="application/octet-stream" sparkle:edSignature="wk7n0odMX3RLR0g+SYxRzfj/SysKTAJgXEhl9u1tn32qGYX9jTlkimJ1cAn3+4XHac+23EMxPu/BYfB8655QDw==" length="7746701"/>
     </item>
+    <item>
+      <title>Version 1.0.9</title>
+      <pubDate>Sat, 26 Dec 2026 15:27:54 +0000</pubDate>
+      <sparkle:version>168</sparkle:version>
+      <sparkle:shortVersionString>1.0.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h2>AgentAwake 1.0.9</h2>
+<ul>
+  <li><b>Battery graph:</b> the Battery tab of the Usage window updates by itself again while it is open. In 1.0.8 it stood still until you changed the range.</li>
+  <li>Right after an update, the panel no longer says that the helper is out of date while the helper is updating itself.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/SyncEdge/agentawake-releases/releases/download/v1.0.9/AgentAwake-1.0.9.dmg" type="application/octet-stream" sparkle:edSignature="Y+xAzvRz5V65Ui8pY424Xv+vNpT7O8nZtGAO2NZK/qld3cVpN6RNNNNDVdhKOOt/36t64hCnV1LYx4sMreJQCw==" length="7749234"/>
+    </item>
   </channel>
 </rss>
