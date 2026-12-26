@@ -62,6 +62,13 @@ In Claude Code:
 /plugin install agentawake@syncedge
 ```
 
+Or in a terminal:
+
+```sh
+claude plugin marketplace add SyncEdge/agentawake-releases
+claude plugin install agentawake@syncedge
+```
+
 Plugin files: [`claude-code/agentawake`](claude-code/agentawake). The app's **Connect agents…** window adds the same hook
 without the plugin.
 
