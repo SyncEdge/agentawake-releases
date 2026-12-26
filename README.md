@@ -38,7 +38,7 @@ AgentAwake makes that switch for you, only while an agent is working, and undoes
 
 ## Price and requirements
 
-Everything works for 14 days without a card or an account. After that it is $9.99 a year for up to 3 Macs, bought inside the app.
+Everything works for 14 days without a card or an account. After that it is $9.99 a year or $19.99 once, for up to 3 Macs, bought inside the app.
 MacBook with macOS 14 or later, Apple silicon or Intel. The app is closed source; the Claude Code plugin in this repository is MIT.
 
 ## Install
