@@ -241,5 +241,24 @@
       ]]></description>
       <enclosure url="https://github.com/SyncEdge/agentawake-releases/releases/download/v1.1.0/AgentAwake-1.1.0.dmg" type="application/octet-stream" sparkle:edSignature="1TdxtR5qCmWIE1QucYO0pSsEc7KeXuMTloOZTHmbVCClRK9r0UVQpsKoHfZ5qhIaYl9LtU+D72Crbh75x8d/BA==" length="8170405"/>
     </item>
+    <item>
+      <title>Version 1.2.0</title>
+      <pubDate>Mon, 28 Dec 2026 03:02:36 +0000</pubDate>
+      <sparkle:version>185</sparkle:version>
+      <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h2>AgentAwake 1.2.0</h2>
+<ul>
+  <li><b>Tokens:</b> a new page counts the tokens your agents use on this Mac, by model, agent and project, for today, 7 days, 30 days or all time. It reads Claude Code, Cowork, Codex, opencode, Hermes and LM Studio.</li>
+  <li><b>Is your plan worth it?</b> See what the same tokens would cost at API prices beside what you pay for Claude or ChatGPT.</li>
+  <li><b>Ways to save:</b> up to four suggestions from your own last 30 days, with the setting or command to copy. AgentAwake never changes your agents' settings.</li>
+  <li><b>With the lid closed:</b> how many tokens your agents used while the Mac was shut, counted from this version on.</li>
+  <li><b>In the panel:</b> a line with today's tokens. And a picture of your totals to share, without project names.</li>
+  <li><b>Private:</b> only totals are kept, and they stay on this Mac. Your prompts and code are not kept or sent. The first count can take a few minutes. You can turn counting off in Settings.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/SyncEdge/agentawake-releases/releases/download/v1.2.0/AgentAwake-1.2.0.dmg" type="application/octet-stream" sparkle:edSignature="GNseKtXjJ8j9hRykvC1tEvJHMUqStBC0so/KbgevL+kX/lV9/5tEz5/xO7D7SABsm6B1tHy7bXg8wYJIlLaHBQ==" length="10417767"/>
+    </item>
   </channel>
 </rss>
